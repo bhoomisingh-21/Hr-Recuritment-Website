@@ -18,7 +18,7 @@ export default function Footer() {
             <h1 className="text-2xl font-semibold">HireHelmet</h1>
           </div>
           <p className="text-sm text-gray-300 max-w-sm leading-relaxed">
-            From sourcing to onboarding, we streamline hiring for top tech roles. Trusted by growing startups & enterprises.
+            From sourcing to onboarding, we streamline hiring for tech, AI and top roles across every function. Trusted by growing startups & enterprises.
           </p>
           <div className="flex space-x-3 mt-5">
             <a href="#" className="bg-[#1c1c1c] p-2 rounded-md hover:bg-green-500 transition">

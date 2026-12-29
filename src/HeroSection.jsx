@@ -116,12 +116,21 @@ const HeroSection = () => {
 
   // Role images for “Roles We Offer”
   const roles = [
+    "/assets/role-chief-of-staff.png",
     "/assets/Data scientist.svg",
+    "/assets/role-video-producer.webp",
+    "/assets/role-credit-manager.png",
     "/assets/mob app dev.svg",
+    "/assets/role-company-secretary.webp",
+    "/assets/role-business-development-manager.png",
     "/assets/Product manger.svg",
+    "/assets/role-social-media-manager.webp",
+    "/assets/role-head-of-risk.png",
     "/assets/security expert.svg",
+    "/assets/role-thumbnail-strategist.webp",
     "/assets/web developer.svg",
     "/assets/AI eng.png",
+    "/assets/role-digital-marketing.webp",
     "/assets/Machine eng.png",
   ];
 
@@ -252,7 +261,7 @@ const HeroSection = () => {
           className="text-[38px] sm:text-5xl lg:text-6xl font-semibold leading-snug mb-4"
           style={{ fontFamily: "'Uncut Sans', sans-serif", fontWeight: 600 }}
         >
-          Power Your Growth With <br /> Top Tech Talent
+          Power Your Growth With <br /> Top Talent
         </motion.h1>
 
         <motion.h2
@@ -270,8 +279,8 @@ const HeroSection = () => {
           className="text-sm sm:text-base lg:text-lg text-gray-300 max-w-xl mb-8"
           style={{ fontFamily: "'Uncut Sans', sans-serif" }}
         >
-          From sourcing to onboarding, we streamline hiring for techies, data experts,
-          product managers, and designers
+          From sourcing to onboarding, we streamline hiring for techies, AI talent, product
+          managers, sales and finance teams, and every role in between
         </motion.p>
 
         <motion.div variants={item}>

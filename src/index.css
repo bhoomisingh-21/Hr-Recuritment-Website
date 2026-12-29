@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@fontsource-variable/schibsted-grotesk";
 
 body {
   font-family: 'Untitled Sans', system-ui, sans-serif;
@@ -57,7 +58,7 @@ html {
 }
 
 .animate-marquee {
-  animation: marquee 30s linear infinite !important;
+  animation: marquee 68s linear infinite !important;
 }
 
 .glow-below {

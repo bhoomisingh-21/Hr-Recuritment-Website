@@ -10,27 +10,27 @@ import Thankyou from "./Thankyou";
 import Founder from "./Founder";
 import HowWeAreDifferent from "./HowWeAreDifferent ";
 
+function Home() {
+  return (
+    <>
+      <HeroSection />
+      <WhoWeAre />
+      <About />
+      <Benefits />
+      <Founder />
+      <HowWeAreDifferent />
+      <Contacts />
+      <Footer />
+    </>
+  );
+}
+
 function App() {
   return (
     <Router>
       <Routes>
         {/* Home Page */}
-        <Route
-          path="/"
-          element={
-            <>
-              <HeroSection />
-              <WhoWeAre />
-              <About />
-              <Benefits />
-              <Founder/>
-                            <HowWeAreDifferent/>
-
-              <Contacts />
-              <Footer />
-            </>
-          }
-        />
+        <Route path="/" element={<Home />} />
         {/* Thank You Page */}
         <Route path="/thankyou" element={<Thankyou />} />
       </Routes>
