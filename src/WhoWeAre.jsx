@@ -3,14 +3,14 @@ import { motion } from "framer-motion";
 
 const mobileLines = [
   "HireHelmet brings you pre-",
-  "vetted tech talent. Built for",
+  "vetted talent. Built for",
   "founders, optimized for ",
   "outcomes. Less hassle.",
   "More hires",
 ];
 
 const desktopLines = [
-  "HireHelmet brings you pre-vetted tech talent",
+  "HireHelmet brings you pre-vetted talent",
   "Built for founders, optimized for outcomes",
   "Less hassle. More hires",
 ];

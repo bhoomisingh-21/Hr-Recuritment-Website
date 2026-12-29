@@ -56,7 +56,7 @@ const FounderSection = () => {
             </p>
 
             <p className="text-neutral-400 leading-relaxed">
-              A startup enthusiast specialized in building products from <span className="italic">ground zero</span>, blending high-level strategy with hands-on technical execution.
+              A startup enthusiast specialized in building products from <span className="italic">ground zero</span>, blending high-level strategy with hands-on execution.
             </p>
           </div>
 
